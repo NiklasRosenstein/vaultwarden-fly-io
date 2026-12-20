@@ -647,8 +647,10 @@ class BackupTests(unittest.TestCase):
                     "AccessKeyId": f"temporary-{len(calls)}",
                     "SecretAccessKey": "temporary-secret",
                     "SessionToken": "temporary-session",
-                    # Inside botocore's advisory window: every access refreshes.
-                    "Expiration": datetime.now(UTC) + timedelta(minutes=12),
+                    # Inside botocore's refresh window (advisory for short-lived
+                    # credentials, mandatory on older releases): every access
+                    # refreshes.
+                    "Expiration": datetime.now(UTC) + timedelta(minutes=4),
                 },
                 "AssumedRoleUser": {
                     "Arn": "arn:aws:sts::123456789012:assumed-role/backup/x"
@@ -739,8 +741,10 @@ class BackupTests(unittest.TestCase):
                     "AccessKeyId": "temporary",
                     "SecretAccessKey": "temporary-secret",
                     "SessionToken": "temporary-session",
-                    # Inside botocore's advisory window: every access refreshes.
-                    "Expiration": datetime.now(UTC) + timedelta(minutes=12),
+                    # Inside botocore's refresh window (advisory for short-lived
+                    # credentials, mandatory on older releases): every access
+                    # refreshes.
+                    "Expiration": datetime.now(UTC) + timedelta(minutes=4),
                 },
             }
 
