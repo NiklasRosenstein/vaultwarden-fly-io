@@ -95,15 +95,15 @@ wheels = [
 
 [[package]]
 name = "boto3-stubs"
-version = "1.44.2"
+version = "1.45.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "botocore-stubs" },
     { name = "types-s3transfer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0f/4c/a2f5984cd879469f23e105d2c440280f99b72b6d6f5a3f2da07872f6cf46/boto3_stubs-1.44.2.tar.gz", hash = "sha256:f8f87bb12525ec822211d5efa1fed17d95116377eeba9440db38d68ada30159d", size = 105755, upload-time = "2026-11-13T00:33:23.842Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/33/8e/df7e3192a1c41d859f11411eefdf0d2a3ae61b7e6b687ae1816437db6331/boto3_stubs-1.45.5.tar.gz", hash = "sha256:a6aad1c1cbc1eaf2972072fc127d54d4affdfd7f1234c6762dec6584a36c71a7", size = 109786, upload-time = "2026-12-19T01:40:14.374Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9b/ae/340178552ece6bb8cfcc50079632c1c80e69e2bc0a6d6cfea28ded56d715/boto3_stubs-1.44.2-py3-none-any.whl", hash = "sha256:df1b4c547844035730f9d6b35539aaf33171239baf1b542e14743c0d04f79c75", size = 72072, upload-time = "2026-11-13T00:33:16.226Z" },
+    { url = "https://files.pythonhosted.org/packages/e6/ed/6612d6e775d7c654dfcb36512eca542fb4c1ce549c7dabc47976b1f08d35/boto3_stubs-1.45.5-py3-none-any.whl", hash = "sha256:1b2541879440a7ad0bca958c4016551be878f8c40d8930ecfd6d71f14e6be9e1", size = 74308, upload-time = "2026-12-19T01:40:09.26Z" },
 ]
 
 [package.optional-dependencies]
@@ -303,11 +303,11 @@ wheels = [
 
 [[package]]
 name = "mypy-boto3-s3"
-version = "1.44.0"
+version = "1.45.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/37/29/2276d9f646696587202b27324aa006a3cdcb54391d7adef34438e4a23b7f/mypy_boto3_s3-1.44.0.tar.gz", hash = "sha256:ed98f0c6abeadbb36a96da2619c8f68f212f6671658defdd3eb80c018c7179da", size = 79411, upload-time = "2026-11-10T21:57:31.682Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/21/3c/640344406c49b13fc17ab8945003f18947c252cda963f0db82cae3790b01/mypy_boto3_s3-1.45.0.tar.gz", hash = "sha256:6b9ec1ff8937e309160d4713094aad2a3d6e38363eaae709186ca36a14fbe7ec", size = 80654, upload-time = "2026-12-14T22:08:23.731Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0e/ae/6546865a7e96d3920d4e6cec3e8ff88229a38737efe9dfa558981c57c609/mypy_boto3_s3-1.44.0-py3-none-any.whl", hash = "sha256:802febb823c2d9a30da52342f8e886c52f6954f74947162d2ce593bff46a42d4", size = 86787, upload-time = "2026-11-10T21:57:29.213Z" },
+    { url = "https://files.pythonhosted.org/packages/e5/e9/70c0738f0048a3e0afe6011b6c6d7354a8519beda416ca7c54938c46533a/mypy_boto3_s3-1.45.0-py3-none-any.whl", hash = "sha256:56ba87927cb8b516abdd7bd39e508c67d0bd20cafbf231c70e826f4b3777380c", size = 88177, upload-time = "2026-12-14T22:08:22.437Z" },
 ]
 
 [[package]]
@@ -572,7 +572,7 @@ requires-dist = [
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "boto3-stubs", extras = ["s3"], specifier = "==1.44.2" },
+    { name = "boto3-stubs", extras = ["s3"], specifier = "==1.45.5" },
     { name = "mypy", specifier = "==2.5.0" },
     { name = "ruff", specifier = "==0.17.3" },
 ]
