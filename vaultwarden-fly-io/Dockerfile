@@ -12,7 +12,7 @@ RUN arch=$(cat /tmp/arch) &&\
     wget https://github.com/yandex-cloud/geesefs/releases/download/v0.43.8/geesefs-linux-${arch} -O geesefs && \
     chmod +x geesefs
 
-FROM ghcr.io/dani-garcia/vaultwarden:1.37.4-alpine
+FROM ghcr.io/dani-garcia/vaultwarden:1.38.0-alpine
 RUN apk add age fuse openssl python3 py3-boto3 py3-pydantic tini
 COPY --from=litestream /litestream /usr/bin/litestream
 COPY --from=geesefs /geesefs /usr/bin/geesefs
